@@ -1,4 +1,4 @@
-Welcome to the ssmmfm wiki!
+### SSMMFM
 
 Contents
-+ [Testing Plan](testing.md)
++ [Testing Plan](Testing-Plan)
