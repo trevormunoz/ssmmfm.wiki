@@ -6,4 +6,4 @@ Verify that:
 ##### Cluster (Backbone.Collection)
 Verify that:
 - [x] collection can be created without a collection of models &mdash; see [cluster.spec.js](https://github.com/trevormunoz/ssmmfm/blob/master/test/tests/cluster.spec.js#L27-L34)
-- [ ] collection can be created with a collection of models
+- [x] collection can be created with a collection of models
