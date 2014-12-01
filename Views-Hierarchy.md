@@ -7,5 +7,6 @@
         * Item View
         * Index Output View
 
+![Diagram of view hierarchy](http://curatingmenus.s3.amazonaws.com/ssmmfm/ssmmfm_views.png)
 
 
