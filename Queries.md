@@ -1,0 +1,22 @@
+This page is a place to document the structure of specific Elasticsearch queries we'll need. $VARIABLE indicates something that needs to be inserted programmatically.
+
+### Random set of fingerprint values
+Returns only values of fingerprint in response.
+```
+{
+    "fields": ["dish_name_fingerprint"],
+    "query": {
+        "function_score": {
+            "query": {
+                "match_all": {}
+            },
+            "functions": [
+                {"random_score": {
+                    "seed": $SEED_VALUE
+                        }
+                    }
+                ]
+            }
+        }
+}
+```
