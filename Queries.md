@@ -20,3 +20,30 @@ Returns only values of fingerprint in response.
         }
 }
 ```
+
+### Matches Fingerprint Faceted by Dish Id
+
+```
+{
+    "size": 0,
+    "query": {
+            "filtered": {
+                "query": {
+                    "match_all": {}
+                },
+                "filter": {
+                    "term": {
+                        "dish_name_fingerprint": "radishes"
+                    }
+                }
+            }
+        },
+    "aggregations": {
+        "dish": {
+            "terms": {
+                "field": "dish_id"
+            }
+        }
+    }
+}
+```
