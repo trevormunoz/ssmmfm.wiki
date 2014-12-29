@@ -33,7 +33,7 @@ Returns only values of fingerprint in response.
                 },
                 "filter": {
                     "term": {
-                        "dish_name_fingerprint": "radishes"
+                        "dish_name_fingerprint": $FINGERPRINT_VALUE
                     }
                 }
             }
