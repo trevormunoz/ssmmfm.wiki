@@ -22,6 +22,7 @@ Returns only values of fingerprint in response.
 ```
 
 ### Matches Fingerprint Faceted by Dish Id
+Returns no document body &mdash; everything of interest is in aggregations
 
 ```
 {
