@@ -41,7 +41,8 @@ Returns only values of fingerprint in response.
     "aggregations": {
         "dish": {
             "terms": {
-                "field": "dish_id"
+                "field": "dish_id",
+                "size": 0
             }
         }
     }
