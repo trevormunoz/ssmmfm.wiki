@@ -49,3 +49,20 @@ Returns no document body &mdash; everything of interest is in aggregations
     }
 }
 ```
+
+### Matches Dish Id
+1 document; returns name and menus appeared fields only
+
+```
+{
+  "size": 1,
+  "fields": ["dish_name", "dish_menus_appeared"],
+  "query": {
+    "constant_score": {
+      "filter": {
+        "term": {"dish_id": $DISH_ID}
+      }
+    }
+  }
+}
+```
