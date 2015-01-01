@@ -44,25 +44,28 @@ Returns no document body &mdash; everything of interest is in aggregations
             "terms": {
                 "field": "dish_id",
                 "size": 0
+            },
+            "aggregations": {
+                "top_names": {
+                    "top_hits": {
+                        "size": 1,
+                        "_source": {
+                            "include": [
+                                "dish_name",
+                                "dish_menus_appeared"
+                            ]
+                        },
+                        "sort": [
+                            {
+                                "dish_menus_appeared": {
+                                    "order": "desc"
+                                }
+                            }
+                        ]
+                    }
+                }
             }
         }
     }
-}
-```
-
-### Matches Dish Id
-1 document; returns name and menus appeared fields only
-
-```
-{
-  "size": 1,
-  "fields": ["dish_name", "dish_menus_appeared"],
-  "query": {
-    "constant_score": {
-      "filter": {
-        "term": {"dish_id": $DISH_ID}
-      }
-    }
-  }
 }
 ```
