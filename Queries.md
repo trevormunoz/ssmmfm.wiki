@@ -76,7 +76,7 @@ Returns no document body &mdash; everything of interest is in aggregations
     "size": 0,
     "query": {
         "filtered": {
-            "filter": {"term": {"dish_name_fingerprint": "lyonnaise potatoes"}}
+            "filter": {"term": {"dish_name_fingerprint": $FINGERPRINT_VALUE}}
         }
     },
     "aggs": {
