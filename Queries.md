@@ -69,3 +69,23 @@ Returns no document body &mdash; everything of interest is in aggregations
     }
 }
 ```
+
+### Aggregated Dishes for Fingerprint
+```
+{
+    "size": 0,
+    "query": {
+        "filtered": {
+            "filter": {"term": {"dish_name_fingerprint": "lyonnaise potatoes"}}
+        }
+    },
+    "aggs": {
+        "dishes": {
+            "terms": {
+                "field": "dish_id",
+                "size": 0
+            }
+        }
+    }
+}
+```
