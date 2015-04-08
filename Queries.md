@@ -89,3 +89,42 @@ Returns no document body &mdash; everything of interest is in aggregations
     }
 }
 ```
+
+### Mapping for Term Index
+```
+{
+    "term": {
+        "dynamic": "strict",
+        "date_detection": "true",
+        "_id": {
+            "path": "term_id"
+        },
+        "properties": {
+            "date_created": {
+                "type": "date",
+                "format": "date_optional_time"
+            },
+            "responsible": {
+                "type": "string",
+                "index": "not_analyzed"
+            },
+            "fingerprint_value": {
+                "type": "string",
+                "index": "not_analyzed"
+            },
+            "index_term": {
+                "type": "string",
+                "index": "not_analyzed"
+            },
+            "term_id": {
+                "type": "string",
+                "index": "not_analyzed"
+            },
+            "dishes_aggregated": {
+                "type": "string",
+                "index_name": "dish_id"
+            }
+        }
+    }
+}
+```
